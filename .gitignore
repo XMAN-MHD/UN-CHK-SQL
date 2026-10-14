@@ -1,0 +1,7 @@
+# Fichiers temporaires Microsoft Office et OS
+~$*
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+__pycache__/
