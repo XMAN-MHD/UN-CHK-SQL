@@ -7,7 +7,9 @@
 ## Séquence 1 — Rappel sur l'algèbre relationnelle
 
 - [Support officiel, 13 pages](sequence-1/sources-officielles/Support_S1_Algebre_relationnelle.pdf)
-- [TD1 officiel, 2 pages](sequence-1/sources-officielles/TD1.pdf) — prévu pour une **séance distincte**, pas la séance 1
+- [TD1 officiel, 2 pages](sequence-1/sources-officielles/TD1.pdf) — étudié lors d'une séance distincte
+- [Corrigé pédagogique non officiel du TD1 — PDF](sequence-1/corriges/TD1_Corrige_pedagogique_IDA_L2_S3_Tuteur_2MD.pdf) (IDA / Licence 2 / Semestre 3)
+- [Corrigé pédagogique non officiel du TD1 — Word modifiable](sequence-1/corriges/TD1_Corrige_pedagogique_IDA_L2_S3_Tuteur_2MD.docx)
 - [Parcours pédagogique PDF, 3 pages](sequence-1/preparations/Parcours_pedagogique_S1_2h.pdf)
 - [Parcours détaillé PDF, 30 pages](sequence-1/preparations/Parcours_detaille_S1_7_parties.pdf) — conservation du document transmis dans le ZIP
 - [Introduction Word](sequence-1/preparations/Introduction_SQL_Algebre_relationnelle.docx) — conservation du document transmis dans le ZIP
@@ -32,7 +34,7 @@
 | 7 | Synthèse et vérification orale | 15 min | Ensemble |
 | **Total** | | **120 min** | |
 
-**La séance 2 est réservée au TD1.** Aucun corrigé du TD n'est présenté comme déjà validé ici.
+**La séance 2 est réservée au TD1.** Le corrigé personnel signé **Mouhamed Moustapha Diouf (alias Tuteur 2MD)** est une proposition pédagogique **non officielle** et peut être amélioré après relecture.
 
 ## Évolution de l'archive
 
