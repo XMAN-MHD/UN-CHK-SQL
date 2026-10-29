@@ -21,6 +21,13 @@
 - [Captures archivées (36 images)](sequence-1/captures/INDEX.md)
 - [Checklist avant / après une séance](sequence-1/checklist.md)
 
+## Séquence 2 — SGBD et Langage de Définition de Données (DDL)
+
+- [Séance 1 — PDF pédagogique personnel : SGBD, MyISAM/InnoDB et DDL (2 h, 19 pages)](sequence-2/seances/Seance_1_SGBD_et_DDL_Tuteur_2MD.pdf)
+- [Présentation et progression de la séquence 2](sequence-2/README.md)
+
+Le PDF de la séance 1 a été préparé, relu et validé avec **Mouhamed Moustapha Diouf (alias Tuteur 2MD)**. Il s'agit d'un **document pédagogique personnel non officiel**, élaboré à partir du support de Langage SQL du Dr I. GAYE (2019). Les séances suivantes et le TD seront traités séparément.
+
 ## Plan de cours : 2 heures (sans TD)
 
 | Ordre | Notions | Durée | Pages du support |
