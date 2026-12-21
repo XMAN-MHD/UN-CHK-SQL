@@ -30,7 +30,8 @@ Le PDF de la séance 1 a été préparé, relu et validé avec **Mouhamed Mousta
 
 ## Séquence 3 — Langage de manipulation de données (DML)
 
-- [Programme et guides du tuteur, deux séances de 2 h](sequence-3/README.md)
+- [Guides V2 du tuteur, deux séances de 2 h](sequence-3/README.md)
+- [Progression et correspondance avec le cours officiel](sequence-3/progression.md)
 - [Ateliers étudiants](sequence-3/TD3/Ateliers_etudiants.pdf)
 - [Scripts SQL](sequence-3/scripts/) et [corrigé du TD3, CINÉMA et BANQUE](sequence-3/TD3/Corrige_TD3_Tuteur_2MD.pdf)
 

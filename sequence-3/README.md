@@ -2,12 +2,15 @@
 
 Licence 2 IDA · Semestre 3 · Tutorat de Mouhamed Moustapha Diouf (Tuteur 2MD). Ressources pédagogiques complémentaires non officielles.
 
-## Parcours
+## Parcours V2
+
+[Table de correspondance avec le cours officiel](progression.md) · 29 activités guidées. Les tableaux montrent les sorties des requêtes de lecture sur les données de test.
+
 
 | Étape | Activité | Documents |
 |---|---|---|
-| Séance 1 · 2 h | INSERT, WHERE, UPDATE, DELETE, transactions et tri | [Guide PDF](seances/Seance_1_DML_Tuteur_2MD.pdf) · [Word](seances/Seance_1_DML_Tuteur_2MD.docx) |
-| Séance 2 · 2 h | Jointures, agrégats, groupes, NULL, ensembles et sous-requêtes | [Guide PDF](seances/Seance_2_DML_Tuteur_2MD.pdf) · [Word](seances/Seance_2_DML_Tuteur_2MD.docx) |
+| Séance 1 · 2 h · 15 pages | INSERT simple et multiple, WHERE, UPDATE, DELETE, transactions, SELECT ALL, DISTINCT, tri et alias | [Guide PDF](seances/Seance_1_DML_Tuteur_2MD.pdf) · [Word](seances/Seance_1_DML_Tuteur_2MD.docx) |
+| Séance 2 · 2 h · 16 pages | Jointures, agrégats, groupes, NULL, ensembles et sous-requêtes | [Guide PDF](seances/Seance_2_DML_Tuteur_2MD.pdf) · [Word](seances/Seance_2_DML_Tuteur_2MD.docx) |
 | Entraînement autonome | Deux ateliers supplémentaires sans solutions | [PDF](TD3/Ateliers_etudiants.pdf) · [Word](TD3/Ateliers_etudiants.docx) |
 | TD 3 · séance distincte | CINÉMA et BANQUE | [Corrigé commenté PDF](TD3/Corrige_TD3_Tuteur_2MD.pdf) · [Word](TD3/Corrige_TD3_Tuteur_2MD.docx) |
 
