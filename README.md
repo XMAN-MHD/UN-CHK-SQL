@@ -28,6 +28,12 @@
 
 Le PDF de la séance 1 a été préparé, relu et validé avec **Mouhamed Moustapha Diouf (alias Tuteur 2MD)**. Il s'agit d'un **document pédagogique personnel non officiel**, élaboré à partir du support de Langage SQL du Dr I. GAYE (2019). Les séances suivantes et le TD seront traités séparément.
 
+## Séquence 3 — Langage de manipulation de données (DML)
+
+- [Programme et guides du tuteur, deux séances de 2 h](sequence-3/README.md)
+- [Ateliers étudiants](sequence-3/TD3/Ateliers_etudiants.pdf)
+- [Scripts SQL](sequence-3/scripts/) et [corrigé du TD3, CINÉMA et BANQUE](sequence-3/TD3/Corrige_TD3_Tuteur_2MD.pdf)
+
 ## Plan de cours : 2 heures (sans TD)
 
 | Ordre | Notions | Durée | Pages du support |
